@@ -1,0 +1,155 @@
+2025-08-27 01:36:53 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-27 01:36:53 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Full Name: Sujal Kumar
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Father Name: Awadhesh Kumar
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Company Name: CCL
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered DOB: 1999-09-02
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Email: sujal@gmail.com
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered Address: Ranchi
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-27 01:36:54 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-27 01:36:55 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-27 01:36:55 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-27 01:36:55 [main] INFO  utils.AppLogger - Form submitted successfully.
+2025-08-27 01:36:59 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-27 01:36:59 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-27 01:36:59 [main] INFO  utils.AppLogger - Entered Full Name: Ravi Kumar
+2025-08-27 01:36:59 [main] INFO  utils.AppLogger - Entered Father Name: Kumar Sr.
+2025-08-27 01:36:59 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered Company Name: ABC Corp
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered DOB: 1990-05-15
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered Email: ravi@gmail
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered Address: Mumbai
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-27 01:37:00 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-27 01:37:04 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-27 01:37:04 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered Full Name: Sujal Kumar
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered Father Name: Awadhesh Kumar
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered Company Name: CCL
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered DOB: 1999-09-02
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered Email: sujal@gmail.com
+2025-08-28 10:20:16 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 10:20:17 [main] INFO  utils.AppLogger - Entered Address: Ranchi
+2025-08-28 10:20:17 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 10:20:17 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 10:20:17 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 10:20:17 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 10:20:17 [main] INFO  utils.AppLogger - Form submitted successfully.
+2025-08-28 10:20:21 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 10:20:21 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Full Name: Ravi Kumar
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Father Name: Kumar Sr.
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Company Name: ABC Corp
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered DOB: 1990-05-15
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Email: ravi@gmail
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered Address: Mumbai
+2025-08-28 10:20:22 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 10:20:23 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 10:20:23 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 10:20:23 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 10:20:26 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 10:20:26 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 10:34:01 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered Full Name: Sujal Kumar
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered Father Name: Awadhesh Kumar
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered Company Name: CCL
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered DOB: 1999-09-02
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered Email: sujal@gmail.com
+2025-08-28 10:34:02 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 10:34:03 [main] INFO  utils.AppLogger - Entered Address: Ranchi
+2025-08-28 10:34:03 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 10:34:03 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 10:34:03 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 10:34:03 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 10:34:03 [main] INFO  utils.AppLogger - Form submitted successfully.
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered Full Name: Ravi Kumar
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered Father Name: Kumar Sr.
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered Company Name: ABC Corp
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered DOB: 1990-05-15
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered Email: ravi@gmail
+2025-08-28 10:34:08 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 10:34:09 [main] INFO  utils.AppLogger - Entered Address: Mumbai
+2025-08-28 10:34:09 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 10:34:09 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 10:34:09 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 10:34:09 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 10:34:13 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 10:34:13 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 17:41:06 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 17:41:06 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 17:41:06 [main] INFO  utils.AppLogger - Entered Full Name: Deep Shikha
+2025-08-28 17:41:06 [main] INFO  utils.AppLogger - Entered Father Name: Pankaj Kumar
+2025-08-28 17:41:06 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 17:41:06 [main] INFO  utils.AppLogger - Entered Company Name: CCL
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Entered DOB: 1999-09-02
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Entered Email: deep@gmail.com
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Entered Address: Ranchi
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 17:41:07 [main] INFO  utils.AppLogger - Form submitted successfully.
+2025-08-28 17:41:12 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 17:41:12 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 17:41:12 [main] INFO  utils.AppLogger - Entered Full Name: Sheron Dae
+2025-08-28 17:41:12 [main] INFO  utils.AppLogger - Entered Father Name: Kumar Sr.
+2025-08-28 17:41:12 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 17:41:12 [main] INFO  utils.AppLogger - Entered Company Name: ABC Corp
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Entered DOB: 1990-05-15
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Entered Email: sheron@gmail
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Entered Address: Mumbai
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 17:41:13 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 17:41:17 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 17:41:17 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Full Name: Deep Shikha
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Father Name: Pankaj Kumar
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Company Name: CCL
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered DOB: 1999-09-02
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Email: deep@gmail.com
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 17:42:02 [main] INFO  utils.AppLogger - Entered Address: Ranchi
+2025-08-28 17:42:03 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 17:42:03 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 17:42:03 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 17:42:03 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 17:42:03 [main] INFO  utils.AppLogger - Form submitted successfully.
+2025-08-28 17:42:07 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 17:42:07 [main] INFO  utils.AppLogger - Filling account form with provided user data.
+2025-08-28 17:42:07 [main] INFO  utils.AppLogger - Entered Full Name: Sheron Dae
+2025-08-28 17:42:07 [main] INFO  utils.AppLogger - Entered Father Name: Kumar Sr.
+2025-08-28 17:42:07 [main] INFO  utils.AppLogger - Entered Occupation: Engineer
+2025-08-28 17:42:07 [main] INFO  utils.AppLogger - Entered Company Name: ABC Corp
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Entered DOB: 1990-05-15
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Entered Email: sheron@gmail
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Entered Phone: 9876543210
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Entered Address: Mumbai
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Entered ID Proof: A123456
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Selected Account Type: Regular Savings
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Entered Initial Deposit: 5000
+2025-08-28 17:42:08 [main] INFO  utils.AppLogger - Form submitted successfully
+2025-08-28 17:42:12 [main] INFO  utils.AppLogger - Initializing driver and opening saving account page.
+2025-08-28 17:42:12 [main] INFO  utils.AppLogger - Filling account form with provided user data.

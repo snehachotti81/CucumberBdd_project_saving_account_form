@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OpenSavingAccountFormSuite" verbose="1">
+  <test name="CucumberTests">
+    <classes>
+      <class name="runner.TestRunner"/>
+    </classes>
+  </test>
+</suite>
